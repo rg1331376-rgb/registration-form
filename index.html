@@ -1,0 +1,228 @@
+
+      
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Registration Form</title>
+          <style>
+            body {
+              font-family: Arial, sans-serif;
+              background: #e0e0e0;  /* grey background */
+              margin: 0;
+              padding: 30px;
+              display: flex;
+              justify-content: center;
+              align-items: flex-start;
+            }
+        
+            .container {
+              background: #fff;
+              padding: 40px;
+              border-radius: 12px;
+              width: 100%;
+              max-width: 900px;
+              box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            }
+        
+            h2 {
+              text-align: center;
+              margin-bottom: 25px;
+              color: #333;
+            }
+        
+            h3 {
+              margin-top: 30px;
+              margin-bottom: 15px;
+              color: #444;
+              border-left: 4px solid #0072ff;
+              padding-left: 10px;
+            }
+        
+            .form-section {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 20px;
+            }
+        
+            .form-group {
+              flex: 1 1 45%;
+              min-width: 250px;
+            }
+        
+            label {
+              font-weight: bold;
+              display: block;
+              margin-bottom: 6px;
+            }
+        
+            input, select, textarea {
+              width: 100%;
+              padding: 10px;
+              border-radius: 6px;
+              border: 1px solid #ccc;
+              font-size: 14px;
+            }
+        
+            textarea {
+              resize: vertical;
+            }
+        
+            .radio-group {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 15px;
+            }
+        
+            .radio-group label {
+              font-weight: normal;
+            }
+        
+            .btn-box {
+              text-align: center;
+              margin-top: 25px;
+            }
+        
+            button {
+              background: #0072ff;
+              color: #fff;
+              padding: 12px 30px;
+              font-size: 16px;
+              border: none;
+              border-radius: 8px;
+              cursor: pointer;
+              transition: 0.3s;
+            }
+        
+            button:hover {
+              background: #0056cc;
+            }
+        
+            @media (max-width: 768px) {
+              .form-group {
+                flex: 1 1 100%;
+              }
+            }
+          </style>
+        </head>
+        <body>
+          <div class="container">
+            <h2>Registration Form</h2>
+            <form>
+        
+              <!-- Personal Info -->
+              <h3>Personal Information</h3>
+              <div class="form-section">
+                <div class="form-group">
+                  <label>First Name</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>Last Name</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>Date of Birth</label>
+                  <input type="date" required>
+                </div>
+                <div class="form-group">
+                  <label>Profile Photo</label>
+                  <input type="file" accept="image/*">
+                </div>
+                <div class="form-group">
+                  <label>Gender</label>
+                  <div class="radio-group">
+                    <label><input type="radio" name="gender"> Male</label>
+                    <label><input type="radio" name="gender"> Female</label>
+                    <label><input type="radio" name="gender"> Other</label>
+                  </div>
+                </div>
+              </div>
+        
+              <!-- Contact Info -->
+              <h3>Contact Information</h3>
+              <div class="form-section">
+                <div class="form-group">
+                  <label>Email</label>
+                  <input type="email" required>
+                </div>
+                <div class="form-group">
+                  <label>Phone</label>
+                  <input type="tel" required>
+                </div>
+                <div class="form-group">
+                  <label>Address</label>
+                  <textarea rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                  <label>City</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>State</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>Country</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>Pincode</label>
+                  <input type="number" required>
+                </div>
+              </div>
+        
+              <!-- Account Info -->
+              <h3>Account Details</h3>
+              <div class="form-section">
+                <div class="form-group">
+                  <label>Username</label>
+                  <input type="text" required>
+                </div>
+                <div class="form-group">
+                  <label>Password</label>
+                  <input type="password" required>
+                </div>
+                <div class="form-group">
+                  <label>Confirm Password</label>
+                  <input type="password" required>
+                </div>
+              </div>
+        
+              <!-- Extra Info -->
+              <h3>Extra Information</h3>
+              <div class="form-section">
+                <div class="form-group">
+                  <label>Skills</label>
+                  <input type="text" placeholder="e.g. HTML, CSS, Drawing, Cooking">
+                </div>
+                <div class="form-group">
+                  <label>Preferred Language</label>
+                  <select>
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Spanish</option>
+                    <option>French</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Short Bio</label>
+                  <textarea rows="4" placeholder="Write about yourself..."></textarea>
+                </div>
+              </div>
+        
+              <!-- Terms -->
+              <div>
+                <label><input type="checkbox" required> I agree to the Terms & Conditions</label>
+              </div>
+        
+              <!-- Submit -->
+              <div class="btn-box">
+                <button type="submit">Register Now</button>
+              </div>
+        
+            </form>
+          </div>
+        </body>
+        </html>
